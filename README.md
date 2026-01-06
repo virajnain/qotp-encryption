@@ -1,1 +1,1 @@
-practice with QOTP encryption
+practice with Qiskit and quantum encryption
